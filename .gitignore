@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# Claude Code
+.claude/
+
+# Generated output (per-issue JSON files from crawling)
+Cell/
+Nature/
+Science/
+*_Vol*_Issue*.json
